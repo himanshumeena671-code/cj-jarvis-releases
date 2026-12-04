@@ -1,0 +1,7 @@
+{
+  "versionCode": 4,
+  "versionName": "2.2",
+  "url": "https://github.com/himanshumeena671-code/cj-jarvis-releases/releases/download/v2.2/CJ-2.2-updater.apk",
+  "sha256": "064178335e30853f9e34705aac4616e01a0823a42735fd3be537e7d451672c11",
+  "notes": "In-app update popup and manual check; verified APK download; Android installer confirmation; permanent signing for future updates."
+}
